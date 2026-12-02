@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 190" fill="none">
+  <path d="M93 25v149" stroke="#70462F" stroke-width="11" stroke-linecap="round"/>
+  <path d="M95 43h65l-14 18 14 18H95V43Z" fill="#B67A49" stroke="#875633" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M94 83H34l14 18-14 18h60V83Z" fill="#875633" stroke="#70462F" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M95 123h70l-14 18 14 18H95v-36Z" fill="#C48A54" stroke="#875633" stroke-width="4" stroke-linejoin="round"/>
+  <text x="120" y="66" fill="#FFF8EA" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">VACATION</text>
+  <text x="64" y="106" fill="#FFF8EA" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">BUSINESS</text>
+  <text x="129" y="147" fill="#FFF8EA" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">CAMPING</text>
+  <path d="M71 174h47" stroke="#70462F" stroke-width="8" stroke-linecap="round"/>
+</svg>
